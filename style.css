@@ -1,0 +1,161 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ddd;
+    
+}
+ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 80%;
+    margin: 10px auto;
+
+}
+.head .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.head .container .nav a{
+    color: black;
+    margin: 0px 10px;
+    letter-spacing: -1px;
+    display: inline;
+
+}
+.head .container .title h1{
+    font-weight: lighter;
+    font-size: 45px;
+    letter-spacing: -5px;
+}
+.row1 .container img{
+    height: 400px;
+    width: 100%;
+}
+.row2 .container {
+    display: flex;
+    font-size: 17px;
+}
+.row2 .container .left{
+
+    padding-right: 80px;
+    
+
+}
+.row2 .container .left h2{
+    font-weight: lighter;
+    padding: 10px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    letter-spacing: -4;
+
+}
+.row2 .container .left ul li{
+    text-decoration: underline;
+    font-weight: lighter;
+    white-space: nowrap;
+    line-height: 3.5;
+    cursor: pointer;
+    
+    
+}
+hr{
+    color: gray;
+    width: 300px;
+}
+
+
+.row2 .container .right .para1 h1 , .para2 h1{
+    margin-top: 50px;
+    font-weight: lighter;
+    letter-spacing: -2;
+
+}
+.row2 .container .right .para1 .date  , .para2 .date {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px;
+    font-weight: lighter;
+    color: rgb(74, 72, 72);
+}
+.row2 .container .right .para1 p , .para2 p{
+    text-align: justify;
+    padding: 10px 25px;
+    font-size: 20px;
+    color: rgb(74, 72, 72);
+    letter-spacing: 2px;
+    line-height: 0.6cm;
+}
+.row2 .container .right .para1 .button h4, .para2 .button h4{
+    float: left;
+    margin: 15px 5px 10px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    font-weight: lighter;
+    font-style: italic;
+    height: 30px;
+    width:100px;
+    padding: 10px 5px 0px 20px;
+}
+
+.row2 .container .right .para2 h1{
+    margin-top:100px;
+}
+
+.footer{
+    height: 100px;
+    background-color: rgb(73, 72, 72);
+}
+.footer p{
+    position: relative;
+    top: 35px;
+    color: #ddd;
+    font-weight: lighter;
+    font-size: 15px;
+    text-align: center;
+}
+
+
+/* media Mobile */
+@media (max-width: 375px){
+    .container{
+        width: 100%;
+        flex-direction: column;
+
+    }
+    .container .title{
+        width: 100%;
+        
+    }
+    .container .nav{
+        width: 100%;
+        display: block;
+    }
+    .row2 .container .right{
+        width: 100%;
+        display: block;
+    }
+}
+
+/* media Tab */
+@media (max-width:768px){
+    .container{
+        width: 100%;
+        flex-direction: column;
+
+    }
+    .row2 .container .right{
+        float: none;
+    }
+    
+}
